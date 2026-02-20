@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="750" viewBox="0 0 500 750">
+  <rect width="100%" height="100%" fill="#08331b"/>
+  <text x="50%" y="55%" fill="#e6eef8" font-family="Inter, sans-serif" font-size="34" text-anchor="middle">Hidden</text>
+  <text x="50%" y="62%" fill="#7c5cff" font-family="Inter, sans-serif" font-size="28" text-anchor="middle">River</text>
+</svg>

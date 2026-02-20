@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Movie Explorer</h1>
+      <div class="controls">
+        <input id="search" placeholder="Search movies, genres, year..." />
+        <select id="sort">
+          <option value="default">Sort: Default</option>
+          <option value="year_desc">Year ↑</option>
+          <option value="year_asc">Year ↓</option>
+          <option value="rating_desc">Rating ↑</option>
+          <option value="rating_asc">Rating ↓</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section id="movies" class="grid"></section>
+    </main>
+
+    <div id="modal" class="modal hidden" aria-hidden="true">
+      <div class="modal-card">
+        <button id="modal-close" class="close">✕</button>
+        <div class="modal-body">
+          <img id="modal-poster" src="" alt="poster" />
+          <div class="modal-info">
+            <h2 id="modal-title"></h2>
+            <p id="modal-meta"></p>
+            <p id="modal-desc"></p>
+            <div class="modal-actions">
+              <a id="modal-trailer" class="btn" target="_blank" rel="noopener">Watch Trailer</a>
+              <button id="modal-fav" class="btn ghost">Toggle Favorite</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
